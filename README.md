@@ -157,6 +157,7 @@ Provided by `include/leetcode.hpp`.
 | 130 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/)                   | [C++](solutions/0130-surrounded-regions.cpp)          | BFS              |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/)                                 | [C++](solutions/0133-clone-graph.cpp)                 |                  |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/)                     | [C++](solutions/0200-number-of-islands.cpp)           | BFS, DFS         |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/)                         | [C++](solutions/0207-course-schedule.cpp)             | Khan             |
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | [C++](solutions/0417-pacific-atlantic-water-flow.cpp) |                  |
 | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)                   | [C++](solutions/0695-max-area-of-island.cpp)          | DFS              |
 | 994 | [Rotting Oranges](leetcode.com/problems/rotting-oranges/)                                 | [C++](solutions/0994-rotting-oranges.cpp)             | multi-source BFS |
