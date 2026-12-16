@@ -160,6 +160,7 @@ Provided by `include/leetcode.hpp`.
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/)                         | [C++](solutions/0207-course-schedule.cpp)             | Kahn             |
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)                   | [C++](solutions/0210-course-schedule-ii.cpp)          | Kahn             |
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | [C++](solutions/0417-pacific-atlantic-water-flow.cpp) |                  |
+| 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/)               | [C++](solutions/0684-redundant-connection.cpp)        | BFS              |
 | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)                   | [C++](solutions/0695-max-area-of-island.cpp)          | DFS              |
 | 994 | [Rotting Oranges](leetcode.com/problems/rotting-oranges/)                                 | [C++](solutions/0994-rotting-oranges.cpp)             | multi-source BFS |
 
